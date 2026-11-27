@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/api/claims
+description: ""
+url: http://localhost:5000/api/claims
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"itemId\": \"6b067eed20a97230aece924b\",\r
+
+    \  \"message\": \"This is my Samsung mobile. I can identify the phone and prove ownership.\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0f9m}}"
+order: 2000

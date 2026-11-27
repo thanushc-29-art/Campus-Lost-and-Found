@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost and Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus Lost & Found</h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#items">Browse Items</a>
+                <a href="report.html">Report Item</a>
+                <a href="dashboard.html">My Dashboard</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Lost Something? Found Something?</h1>
+        <p>Helping students reconnect with their lost belongings.</p>
+        <a href="#items" class="btn">Browse Items</a>
+    </section>
+
+    <section class="search-section">
+        <h2>Find Your Lost Item</h2>
+
+        <input type="text" id="searchInput" placeholder="Search for an item...">
+        <input type="text" id="locationFilter" placeholder="Search by location...">
+
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Books">Books</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Bags">Bags</option>
+            <option value="Clothing">Clothing</option>
+        </select>
+
+        <select id="typeFilter">
+            <option value="">All Items</option>
+            <option value="lost">Lost Items</option>
+            <option value="found">Found Items</option>
+        </select>
+
+        <select id="dateSort">
+            <option value="">Sort by Date</option>
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+        </select>
+
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn" type="button">Clear Filters</button>
+    </section>
+
+    <section class="items-section" id="items">
+        <h2>Recent Lost & Found Items</h2>
+
+        <div id="itemsContainer" class="items-container">
+            <p>Loading items...</p>
+        </div>
+    </section>
+
+    <section class="report-section" id="report">
+        <h2>Help Someone Find Their Belongings</h2>
+        <p>Report a lost or found item on campus.</p>
+        <a href="report.html" class="btn">Report an Item</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Campus Lost and Found Portal. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

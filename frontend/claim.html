@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claim Item - Campus Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus Lost & Found</h2>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">My Dashboard</a>
+                <a href="report.html">Report Item</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="auth-container">
+        <div class="auth-box">
+            <h2>Claim Found Item</h2>
+            <p>Provide a message explaining why this item belongs to you.</p>
+
+            <form id="claimForm">
+
+                <label for="message">Claim Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Explain how you can identify this item..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">Submit Claim</button>
+
+            </form>
+
+            <p id="responseMessage"></p>
+
+            <p class="auth-link">
+                <a href="index.html">Back to Home</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Campus Lost and Found Portal. All Rights Reserved.</p>
+    </footer>
+
+    <script src="claim.js"></script>
+</body>
+</html>

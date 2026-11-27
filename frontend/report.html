@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Item - Campus Lost and Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>Report an Item</h2>
+            <p>Provide details about the lost or found item.</p>
+
+            <form id="reportForm">
+                <label for="itemName">Item Name</label>
+                <input type="text" id="itemName" placeholder="Enter item name" required>
+
+                <label for="description">Description</label>
+                <input type="text" id="description" placeholder="Describe the item" required>
+
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Books">Books</option>
+                    <option value="Accessories">Accessories</option>
+                    <option value="Bags">Bags</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="type">Item Type</label>
+                <select id="type" required>
+                    <option value="">Select Type</option>
+                    <option value="lost">Lost Item</option>
+                    <option value="found">Found Item</option>
+                </select>
+
+                <label for="location">Location</label>
+                <input type="text" id="location" placeholder="Where was it lost or found?" required>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+
+                <button type="submit">Submit Report</button>
+            </form>
+
+            <p id="message"></p>
+
+            <a href="index.html">Back to Home</a>
+        </div>
+    </div>
+
+    <script src="report.js"></script>
+</body>
+</html>

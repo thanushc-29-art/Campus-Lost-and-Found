@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/api/items/6b05ae0e20a97230aece9248
+description: ""
+url: http://localhost:5000/api/items/6b05ae0e20a97230aece9248
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"description\": \"Silver HP laptop lost near the library entrance\",\r
+
+    \  \"location\": \"Library Entrance\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0v9i}}"
+order: 1000
