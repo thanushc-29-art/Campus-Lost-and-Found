@@ -1,4 +1,6 @@
 
+const API_URL = "https://campus-lost-and-found-1-k6dt.onrender.com/api/items";
+
 const reportForm = document.getElementById("reportForm");
 const message = document.getElementById("message");
 
@@ -22,7 +24,7 @@ reportForm.addEventListener("submit", async function (event) {
     };
 
     try {
-        const response = await fetch("http://localhost:5000/api/items", {
+        const response = await fetch(API_URL, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",

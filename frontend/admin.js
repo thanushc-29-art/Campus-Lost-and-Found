@@ -1,3 +1,4 @@
+
 const claimsContainer = document.getElementById("claimsContainer");
 
 const token = localStorage.getItem("token");
@@ -9,7 +10,7 @@ async function fetchClaims() {
     }
 
     try {
-        const response = await fetch("http://localhost:5000/api/claims", {
+        const response = await fetch("https://campus-lost-and-found-1-k6dt.onrender.com/api/claims", {
             headers: {
                 "Authorization": `Bearer ${token}`
             }
@@ -95,7 +96,7 @@ function displayClaims(claims) {
 async function reviewClaim(claimId, status) {
     try {
         const response = await fetch(
-            `http://localhost:5000/api/claims/${claimId}/review`,
+            `https://campus-lost-and-found-1-k6dt.onrender.com/api/claims/${claimId}/review`,
             {
                 method: "PATCH",
                 headers: {

@@ -1,4 +1,6 @@
 
+const API_URL = "https://campus-lost-and-found-1-k6dt.onrender.com/api/users/login";
+
 const loginForm = document.getElementById("loginForm");
 const message = document.getElementById("message");
 
@@ -9,7 +11,7 @@ loginForm.addEventListener("submit", async function (event) {
     const password = document.getElementById("password").value;
 
     try {
-        const response = await fetch("http://localhost:5000/api/users/login", {
+        const response = await fetch(API_URL, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

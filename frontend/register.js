@@ -1,3 +1,6 @@
+
+const API_URL = "https://campus-lost-and-found-1-k6dt.onrender.com/api/users/register";
+
 const registerForm = document.getElementById("registerForm");
 const message = document.getElementById("message");
 
@@ -15,7 +18,7 @@ registerForm.addEventListener("submit", async function (event) {
     }
 
     try {
-        const response = await fetch("http://localhost:5000/api/users/register", {
+        const response = await fetch(API_URL, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

@@ -1,3 +1,4 @@
+
 const token = localStorage.getItem("token");
 
 const myItemsContainer = document.getElementById("myItemsContainer");
@@ -9,7 +10,7 @@ if (!token) {
 
 async function fetchMyItems() {
     try {
-        const response = await fetch("http://localhost:5000/api/items/my-items", {
+        const response = await fetch("https://campus-lost-and-found-1-k6dt.onrender.com/api/items/my-items", {
             headers: {
                 "Authorization": `Bearer ${token}`
             }
@@ -58,7 +59,7 @@ function displayItems(items) {
 
 async function fetchMyClaims() {
     try {
-        const response = await fetch("http://localhost:5000/api/claims/my-claims", {
+        const response = await fetch("https://campus-lost-and-found-1-k6dt.onrender.com/api/claims/my-claims", {
             headers: {
                 "Authorization": `Bearer ${token}`
             }
